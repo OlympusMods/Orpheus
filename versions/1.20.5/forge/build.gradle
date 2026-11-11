@@ -60,12 +60,15 @@ minecraft {
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
-    mavenLocal()
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
 
 }
 
 dependencies {
-    implementation "com.github.olympus.proteus:proteus-forge-${project.proteus_range}:${project.proteus_version}"
+    implementation "maven.modrinth:S9H9TVdr:${project.proteus_version}+forge-${project.proteus_range}"
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
 }

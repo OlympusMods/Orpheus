@@ -5,7 +5,10 @@ plugins {
 }
 
 repositories {
-	mavenLocal()
+	maven {
+		url = 'https://api.modrinth.com/maven'
+		content { includeGroup 'maven.modrinth' }
+	}
 }
 
 loom {
@@ -22,7 +25,7 @@ dependencies {
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-	modImplementation "com.github.olympus.proteus:proteus-fabric-${project.proteus_range}:${project.proteus_version}"
+	modImplementation "maven.modrinth:S9H9TVdr:${project.proteus_version}+fabric-${project.proteus_range}"
 }
 
 processResources {

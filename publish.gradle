@@ -57,6 +57,7 @@ publishMods {
             accessToken = modrinthToken
             minecraftVersions.addAll(supportedVersions)
             info.requires.each { requires(it) }
+            requires('S9H9TVdr')
         }
     }
 
@@ -69,6 +70,7 @@ publishMods {
             clientRequired = true
             serverRequired = false
             info.requires.each { requires(it) }
+            requires('proteus-by-olympus')
         }
     }
 }

@@ -43,7 +43,10 @@ minecraft {
 }
 
 repositories {
-    mavenLocal()
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
     minecraft.mavenizer(it)
     maven fg.forgeMaven
     maven fg.minecraftLibsMaven
@@ -51,7 +54,7 @@ repositories {
 }
 
 dependencies {
-    implementation "com.github.olympus.proteus:proteus-forge-${project.proteus_range}:${project.proteus_version}"
+    implementation "maven.modrinth:S9H9TVdr:${project.proteus_version}+forge-${project.proteus_range}"
     implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
     annotationProcessor 'net.minecraftforge:eventbus-validator:7.0.1'
 }

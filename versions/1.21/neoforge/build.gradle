@@ -20,7 +20,10 @@ sourceSets.main.resources {
 }
 
 repositories {
-    mavenLocal()
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
 }
 
 base {
@@ -79,7 +82,7 @@ configurations {
 }
 
 dependencies {
-    implementation "com.github.olympus.proteus:proteus-neoforge-${project.proteus_range}:${project.proteus_version}"
+    implementation "maven.modrinth:S9H9TVdr:${project.proteus_version}+neoforge-${project.proteus_range}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
