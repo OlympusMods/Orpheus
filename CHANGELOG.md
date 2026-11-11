@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
 - No songs start and no Now Playing toast shows while the Master or Music volume is at 0, and the pause between songs waits until the sound is back
 - The menu, toast and Appearance settings now come from the Proteus library, which has to be installed next to Orpheus. The style, accent and toast settings are shared with every other mod that uses Proteus and are stored in config/proteus/ui.json
