@@ -35,7 +35,7 @@ Precise control over vanilla Minecraft music: per-situation track lists, frequen
 [[dependencies.${mod_id}]]
     modId="proteus"
     mandatory=true
-    versionRange="[1.1.0,)"
+    versionRange="[1.2,)"
     ordering="NONE"
     side="BOTH"
 
